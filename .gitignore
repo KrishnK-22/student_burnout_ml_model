@@ -1,0 +1,33 @@
+# Node modules
+frontend/node_modules/
+node_modules/
+
+# Python virtual environments
+backend/venv/
+venv/
+env/
+.env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts
+frontend/dist/
+dist/
+build/
+*.DS_Store
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# IDE specific files
+.idea/
+.vscode/
+
+# SQLite databases
+*.sqlite3
+*.db
